@@ -1,0 +1,10 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /project_inquiries/{id} {
+      allow create: if request.auth != null
+        && request.resource.data.submittedByUid == request.auth.uid;
+      allow read, update, delete: if false;
+    }
+  }
+}
