@@ -48,8 +48,8 @@ export const SERVICES = [
   {
     title: 'Business Website Development',
     icon: Globe,
-    accent: 'from-indigo-500/20 to-cyan-500/10',
-    iconColor: 'text-indigo-400',
+    accent: 'from-copper-500/20 to-sand-500/10',
+    iconColor: 'text-copper-400',
     description:
       'High-converting digital storefronts that establish authority and generate qualified leads.',
     features: [
@@ -62,8 +62,8 @@ export const SERVICES = [
   {
     title: 'E-commerce Development',
     icon: ShoppingBag,
-    accent: 'from-violet-500/20 to-indigo-500/10',
-    iconColor: 'text-violet-400',
+    accent: 'from-clay-500/20 to-copper-500/10',
+    iconColor: 'text-clay-400',
     description:
       'Complete online stores engineered for frictionless browsing, checkout, and order management.',
     features: [
@@ -76,8 +76,8 @@ export const SERVICES = [
   {
     title: 'Full-Stack Web Applications',
     icon: Terminal,
-    accent: 'from-cyan-500/20 to-blue-500/10',
-    iconColor: 'text-cyan-400',
+    accent: 'from-sand-500/20 to-blue-500/10',
+    iconColor: 'text-sand-400',
     description:
       'Robust, scalable web applications built with modern React, Next.js, Node.js, and PostgreSQL.',
     features: [
@@ -90,7 +90,7 @@ export const SERVICES = [
   {
     title: 'Dashboard & Admin Panels',
     icon: LayoutDashboard,
-    accent: 'from-blue-500/20 to-indigo-500/10',
+    accent: 'from-blue-500/20 to-copper-500/10',
     iconColor: 'text-blue-400',
     description:
       'Internal tools and client portals that centralize operations and visualize business data.',
@@ -104,7 +104,7 @@ export const SERVICES = [
   {
     title: 'UI/UX & Website Redesign',
     icon: Palette,
-    accent: 'from-fuchsia-500/20 to-violet-500/10',
+    accent: 'from-fuchsia-500/20 to-clay-500/10',
     iconColor: 'text-fuchsia-400',
     description:
       'Transform outdated websites into refined, modern interfaces that elevate brand perception.',
@@ -118,7 +118,7 @@ export const SERVICES = [
   {
     title: 'Maintenance & Support',
     icon: Wrench,
-    accent: 'from-emerald-500/20 to-cyan-500/10',
+    accent: 'from-emerald-500/20 to-sand-500/10',
     iconColor: 'text-emerald-400',
     description:
       'Reliable ongoing technical care to keep your website fast, secure, and up to date.',
@@ -306,19 +306,19 @@ export const TECH_CATEGORIES = [
   {
     category: 'Frontend',
     icon: Code2,
-    color: 'text-indigo-400',
+    color: 'text-copper-400',
     items: ['React', 'Next.js', 'TypeScript', 'Tailwind CSS'],
   },
   {
     category: 'Backend',
     icon: Server,
-    color: 'text-cyan-400',
+    color: 'text-sand-400',
     items: ['Node.js', 'API Development', 'Server Actions'],
   },
   {
     category: 'Database',
     icon: Database,
-    color: 'text-violet-400',
+    color: 'text-clay-400',
     items: ['PostgreSQL', 'Supabase', 'Data Modeling'],
   },
   {

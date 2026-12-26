@@ -21,6 +21,28 @@ import FAQ from './sections/FAQ';
 
 export default function App() {
   const inquiry = useInquiryForm();
+  const [motionEnabled, setMotionEnabled] = useState(() => !window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  useEffect(() => {
+    const preference = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const sync = (event) => setMotionEnabled(!event.matches);
+    preference.addEventListener('change', sync);
+    return () => preference.removeEventListener('change', sync);
+  }, []);
+  useEffect(() => {
+    document.documentElement.dataset.motion = motionEnabled ? 'on' : 'off';
+    if (!motionEnabled) return;
+    const elements = document.querySelectorAll('main section:not(.hero-section) h2, main article');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('cinematic-reveal');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    elements.forEach((element) => observer.observe(element));
+    return () => observer.disconnect();
+  }, [motionEnabled]);
 
   // Navigation & UI state
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -72,8 +94,9 @@ export default function App() {
   )}`;
 
   return (
-    <div className="min-h-screen bg-[#05070B] text-slate-200 font-sans antialiased selection:bg-indigo-500/30 selection:text-indigo-200 overflow-x-hidden">
+    <div className="min-h-screen bg-[#100d0b] text-stone-200 font-sans antialiased selection:bg-copper-500/30 selection:text-copper-200 overflow-x-hidden">
       <AmbientBackground />
+      <button type="button" className="motion-control" aria-pressed={motionEnabled} onClick={() => setMotionEnabled(value => !value)}>Motion {motionEnabled ? 'on' : 'off'}</button>
       <Header
         scrolled={scrolled}
         navigateToSection={navigateToSection}
@@ -90,6 +113,7 @@ export default function App() {
           navigateToSection={navigateToSection}
           handleDownloadProfile={handleDownloadProfile}
           profileDownloaded={profileDownloaded}
+          motionEnabled={motionEnabled}
         />
         <About
           handleDownloadProfile={handleDownloadProfile}

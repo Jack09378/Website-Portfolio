@@ -1,6 +1,6 @@
 export function scrollToSection(id) {
   const element = document.querySelector(id);
-  element?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  element?.scrollIntoView({ behavior: document.documentElement.dataset.motion === 'off' ? 'auto' : 'smooth', block: 'start' });
 }
 
 export function validateInquiry(formData) {

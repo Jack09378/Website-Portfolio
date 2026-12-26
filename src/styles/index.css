@@ -9,10 +9,45 @@ html {
 body {
   margin: 0;
   min-width: 320px;
-  background: #05070b;
+  background: #100d0b;
   font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 
 button, a {
   -webkit-tap-highlight-color: transparent;
+}
+
+/* DevStudio cinematic theme */
+body { color: #eee5d7; }
+.hero-section { position: relative; background: radial-gradient(ellipse at 75% 33%, #36211755, transparent 53%); }
+.hero-title { font-family: Georgia, 'Times New Roman', serif; letter-spacing: -0.05em; }
+.hero-accent { color: #e6bd8f; }
+.cinematic-stage {
+  position: relative; isolation: isolate; perspective: 1000px;
+  max-width: 620px; margin-inline: auto; padding: 0 10px 16px;
+  background: radial-gradient(ellipse at var(--light-x,50%) var(--light-y,10%), #b16f3930, transparent 62%);
+}
+.cinematic-sculpture { height: clamp(130px, 20vw, 202px); position: relative; overflow: hidden; }
+.cinematic-sculpture canvas { display: block; width: 100%; height: 100%; }
+.cinematic-panel { position: relative; transform: rotateX(var(--tilt-x,0deg)) rotateY(var(--tilt-y,0deg)); transform-origin: center; transition: transform .4s cubic-bezier(.2,.8,.2,1); }
+.showcase-card { box-shadow: 0 30px 75px #0009, 0 0 32px #b16f3912; }
+.motion-control { position: fixed; bottom: 18px; right: 18px; z-index: 45; border: 1px solid #9d78545c; border-radius: 50px; padding: 9px 15px; font-size: 12px; color: #e7c39c; background: #211911ed; backdrop-filter: blur(12px); box-shadow: 0 4px 18px #0006; }
+.motion-control:hover { border-color: #d6ae77; }
+.motion-control:focus-visible { outline: 2px solid #e6bd8f; outline-offset: 3px; }
+.project-preview-inner { height: 100%; transition: transform .65s cubic-bezier(.2,.8,.2,1); }
+.group:hover .project-preview-inner, .group:focus-within .project-preview-inner { transform: scale(1.045); }
+@keyframes cinematic-in { from { opacity: .3; transform: translateY(22px); filter: blur(5px); } to { opacity: 1; transform: translateY(0); filter: blur(0); } }
+@keyframes cinematic-art { from { opacity: 0; clip-path: inset(15% 0 40% 0); } to { opacity: 1; clip-path: inset(0); } }
+html[data-motion='on'] .hero-copy { animation: cinematic-in .85s cubic-bezier(.2,.75,.2,1) both; }
+html[data-motion='on'] .cinematic-sculpture { animation: cinematic-art 1.15s ease-out both; }
+html[data-motion='on'] .cinematic-reveal { animation: cinematic-in .7s cubic-bezier(.2,.75,.2,1); }
+html[data-motion='off'] { scroll-behavior: auto !important; }
+html[data-motion='off'] *, html[data-motion='off'] *::before, html[data-motion='off'] *::after { animation: none !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+html[data-motion='off'] .cinematic-panel, html[data-motion='off'] .project-preview-inner { transform: none !important; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+@media (max-width: 640px) {
+  .cinematic-stage { padding-inline: 0; }
+  .motion-control { bottom: 12px; right: 12px; }
 }

@@ -9,16 +9,16 @@ export default function MobileMenu({ mobileMenuOpen, setMobileMenuOpen, navigate
         className="fixed inset-0 bg-black/75 backdrop-blur-sm"
         onClick={() => setMobileMenuOpen(false)}
       />
-      <div className="fixed top-0 right-0 bottom-0 w-72 max-w-[85vw] bg-[#0D1117] border-l border-white/10 p-6 flex flex-col justify-between shadow-2xl">
+      <div className="fixed top-0 right-0 bottom-0 w-72 max-w-[85vw] bg-[#1b1713] border-l border-white/10 p-6 flex flex-col justify-between shadow-2xl">
         <div>
           <div className="flex items-center justify-between mb-8">
             <span className="text-base font-bold text-white">
-              DevStudio<span className="text-indigo-400">.</span>
+              DevStudio<span className="text-copper-400">.</span>
             </span>
             <button
               onClick={() => setMobileMenuOpen(false)}
               aria-label="Close menu"
-              className="p-2 rounded-full bg-white/5 text-slate-300 hover:text-white"
+              className="p-2 rounded-full bg-white/5 text-stone-300 hover:text-white"
             >
               <X className="w-5 h-5" />
             </button>
@@ -32,7 +32,7 @@ export default function MobileMenu({ mobileMenuOpen, setMobileMenuOpen, navigate
                   e.preventDefault();
                   navigateToSection(link.href);
                 }}
-                className="px-4 py-3 rounded-xl text-base font-medium text-slate-300 hover:text-white hover:bg-white/[0.06] transition-colors"
+                className="px-4 py-3 rounded-xl text-base font-medium text-stone-300 hover:text-white hover:bg-white/[0.06] transition-colors"
               >
                 {link.label}
               </a>
@@ -43,7 +43,7 @@ export default function MobileMenu({ mobileMenuOpen, setMobileMenuOpen, navigate
         <div className="space-y-3 pt-6 border-t border-white/10">
           <button
             onClick={() => navigateToSection('#contact')}
-            className="w-full py-3 px-4 rounded-xl text-sm font-semibold text-white bg-gradient-to-r from-indigo-500 to-violet-500 shadow-lg shadow-indigo-500/20"
+            className="w-full py-3 px-4 rounded-xl text-sm font-semibold text-white bg-gradient-to-r from-copper-500 to-clay-500 shadow-lg shadow-copper-500/20"
           >
             Start a Project
           </button>
@@ -52,7 +52,7 @@ export default function MobileMenu({ mobileMenuOpen, setMobileMenuOpen, navigate
               setMobileMenuOpen(false);
               handleDownloadProfile();
             }}
-            className="w-full py-2.5 px-4 rounded-xl text-sm font-medium text-slate-300 bg-white/[0.04] border border-white/10 flex items-center justify-center gap-2"
+            className="w-full py-2.5 px-4 rounded-xl text-sm font-medium text-stone-300 bg-white/[0.04] border border-white/10 flex items-center justify-center gap-2"
           >
             <Download className="w-4 h-4" />
             Download Profile

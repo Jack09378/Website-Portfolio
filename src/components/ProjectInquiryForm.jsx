@@ -4,7 +4,7 @@ import { WEBSITE_TYPES, REQUIRED_FEATURES, BUDGET_OPTIONS } from '../data/siteDa
 export default function ProjectInquiryForm({ formData, setFormData, formErrors, isSubmitting, submitStatus, setSubmitStatus, submitErrorMsg, submittedSummary, setSubmittedSummary, handleFormSubmit, toggleFeature }) {
   return (
     <div className="lg:col-span-7">
-      <div className="rounded-3xl bg-[#0D1117] border border-white/[0.08] p-6 sm:p-8 shadow-2xl">
+      <div className="rounded-3xl bg-[#1b1713] border border-white/[0.08] p-6 sm:p-8 shadow-2xl">
         {submitStatus === 'success' && submittedSummary ? (
           <div className="py-8 text-center space-y-6">
             <div className="w-16 h-16 rounded-full bg-emerald-500/15 border border-emerald-400/30 flex items-center justify-center mx-auto">
@@ -14,39 +14,39 @@ export default function ProjectInquiryForm({ formData, setFormData, formErrors, 
               <h3 className="text-2xl font-bold text-white">
                 Project Inquiry Received!
               </h3>
-              <p className="text-sm text-slate-400 max-w-md mx-auto">
+              <p className="text-sm text-stone-400 max-w-md mx-auto">
                 Thank you,{' '}
                 <span className="text-white font-medium">
                   {submittedSummary.fullName}
                 </span>
                 . Your inquiry has been securely saved and I will follow up at{' '}
-                <span className="text-indigo-300">{submittedSummary.email}</span> shortly.
+                <span className="text-copper-300">{submittedSummary.email}</span> shortly.
               </p>
             </div>
 
-            <div className="text-left rounded-2xl bg-[#05070B] border border-white/10 p-5 max-w-md mx-auto space-y-2 text-sm">
+            <div className="text-left rounded-2xl bg-[#100d0b] border border-white/10 p-5 max-w-md mx-auto space-y-2 text-sm">
               <div className="flex justify-between">
-                <span className="text-slate-400">Website Type:</span>
+                <span className="text-stone-400">Website Type:</span>
                 <span className="text-white font-medium">
                   {submittedSummary.websiteType}
                 </span>
               </div>
               <div className="flex justify-between">
-                <span className="text-slate-400">Estimated Budget:</span>
+                <span className="text-stone-400">Estimated Budget:</span>
                 <span className="text-white font-medium">
                   {submittedSummary.estimatedBudget}
                 </span>
               </div>
               {submittedSummary.requiredFeatures.length > 0 && (
                 <div className="pt-2 border-t border-white/10">
-                  <span className="text-slate-400 block mb-1.5">
+                  <span className="text-stone-400 block mb-1.5">
                     Selected Features:
                   </span>
                   <div className="flex flex-wrap gap-1.5">
                     {submittedSummary.requiredFeatures.map((f) => (
                       <span
                         key={f}
-                        className="px-2 py-0.5 rounded bg-indigo-500/15 text-indigo-300 text-xs"
+                        className="px-2 py-0.5 rounded bg-copper-500/15 text-copper-300 text-xs"
                       >
                         {f}
                       </span>
@@ -79,8 +79,8 @@ export default function ProjectInquiryForm({ formData, setFormData, formErrors, 
             {/* Name & Email */}
             <div className="grid sm:grid-cols-2 gap-5">
               <div>
-                <label className="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
-                  Full Name <span className="text-indigo-400">*</span>
+                <label className="block text-xs font-semibold uppercase tracking-wider text-stone-300 mb-2">
+                  Full Name <span className="text-copper-400">*</span>
                 </label>
                 <input
                   type="text"
@@ -92,7 +92,7 @@ export default function ProjectInquiryForm({ formData, setFormData, formErrors, 
                     }))
                   }
                   placeholder="Alex Morgan"
-                  className={`w-full px-4 py-3 rounded-xl bg-[#05070B] border text-sm text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-indigo-500/50 transition-all ${
+                  className={`w-full px-4 py-3 rounded-xl bg-[#100d0b] border text-sm text-white placeholder-stone-500 focus:outline-none focus:ring-2 focus:ring-copper-500/50 transition-all ${
                     formErrors.fullName ? 'border-rose-500/60' : 'border-white/10'
                   }`}
                 />
@@ -102,8 +102,8 @@ export default function ProjectInquiryForm({ formData, setFormData, formErrors, 
               </div>
 
               <div>
-                <label className="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
-                  Email Address <span className="text-indigo-400">*</span>
+                <label className="block text-xs font-semibold uppercase tracking-wider text-stone-300 mb-2">
+                  Email Address <span className="text-copper-400">*</span>
                 </label>
                 <input
                   type="email"
@@ -115,7 +115,7 @@ export default function ProjectInquiryForm({ formData, setFormData, formErrors, 
                     }))
                   }
                   placeholder="alex@company.com"
-                  className={`w-full px-4 py-3 rounded-xl bg-[#05070B] border text-sm text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-indigo-500/50 transition-all ${
+                  className={`w-full px-4 py-3 rounded-xl bg-[#100d0b] border text-sm text-white placeholder-stone-500 focus:outline-none focus:ring-2 focus:ring-copper-500/50 transition-all ${
                     formErrors.email ? 'border-rose-500/60' : 'border-white/10'
                   }`}
                 />
@@ -128,8 +128,8 @@ export default function ProjectInquiryForm({ formData, setFormData, formErrors, 
             {/* Business Name & Estimated Budget */}
             <div className="grid sm:grid-cols-2 gap-5">
               <div>
-                <label className="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
-                  Business Name <span className="text-slate-500">(Optional)</span>
+                <label className="block text-xs font-semibold uppercase tracking-wider text-stone-300 mb-2">
+                  Business Name <span className="text-stone-500">(Optional)</span>
                 </label>
                 <input
                   type="text"
@@ -141,12 +141,12 @@ export default function ProjectInquiryForm({ formData, setFormData, formErrors, 
                     }))
                   }
                   placeholder="Acme Studio LLC"
-                  className="w-full px-4 py-3 rounded-xl bg-[#05070B] border border-white/10 text-sm text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-indigo-500/50 transition-all"
+                  className="w-full px-4 py-3 rounded-xl bg-[#100d0b] border border-white/10 text-sm text-white placeholder-stone-500 focus:outline-none focus:ring-2 focus:ring-copper-500/50 transition-all"
                 />
               </div>
 
               <div>
-                <label className="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                <label className="block text-xs font-semibold uppercase tracking-wider text-stone-300 mb-2">
                   Estimated Budget
                 </label>
                 <select
@@ -157,10 +157,10 @@ export default function ProjectInquiryForm({ formData, setFormData, formErrors, 
                       estimatedBudget: e.target.value,
                     }))
                   }
-                  className="w-full px-4 py-3 rounded-xl bg-[#05070B] border border-white/10 text-sm text-white focus:outline-none focus:ring-2 focus:ring-indigo-500/50 transition-all"
+                  className="w-full px-4 py-3 rounded-xl bg-[#100d0b] border border-white/10 text-sm text-white focus:outline-none focus:ring-2 focus:ring-copper-500/50 transition-all"
                 >
                   {BUDGET_OPTIONS.map((opt) => (
-                    <option key={opt} value={opt} className="bg-[#0D1117]">
+                    <option key={opt} value={opt} className="bg-[#1b1713]">
                       {opt}
                     </option>
                   ))}
@@ -170,7 +170,7 @@ export default function ProjectInquiryForm({ formData, setFormData, formErrors, 
 
             {/* Website Type Pills */}
             <div>
-              <label className="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2.5">
+              <label className="block text-xs font-semibold uppercase tracking-wider text-stone-300 mb-2.5">
                 Website Type
               </label>
               <div className="flex flex-wrap gap-2">
@@ -188,8 +188,8 @@ export default function ProjectInquiryForm({ formData, setFormData, formErrors, 
                       }
                       className={`px-3.5 py-2 rounded-full text-xs font-medium border transition-all cursor-pointer ${
                         selected
-                          ? 'bg-indigo-500 text-white border-indigo-400 shadow-md shadow-indigo-500/20'
-                          : 'bg-[#05070B] text-slate-300 border-white/10 hover:border-white/25'
+                          ? 'bg-copper-500 text-white border-copper-400 shadow-md shadow-copper-500/20'
+                          : 'bg-[#100d0b] text-stone-300 border-white/10 hover:border-white/25'
                       }`}
                     >
                       {type}
@@ -201,9 +201,9 @@ export default function ProjectInquiryForm({ formData, setFormData, formErrors, 
 
             {/* Required Features Multi-select */}
             <div>
-              <label className="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2.5">
+              <label className="block text-xs font-semibold uppercase tracking-wider text-stone-300 mb-2.5">
                 Required Features{' '}
-                <span className="text-slate-500">(Select all that apply)</span>
+                <span className="text-stone-500">(Select all that apply)</span>
               </label>
               <div className="flex flex-wrap gap-2">
                 {REQUIRED_FEATURES.map((feat) => {
@@ -215,8 +215,8 @@ export default function ProjectInquiryForm({ formData, setFormData, formErrors, 
                       onClick={() => toggleFeature(feat)}
                       className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-medium border transition-all cursor-pointer ${
                         selected
-                          ? 'bg-cyan-500/15 text-cyan-300 border-cyan-400/40'
-                          : 'bg-[#05070B] text-slate-400 border-white/10 hover:text-slate-200 hover:border-white/20'
+                          ? 'bg-sand-500/15 text-sand-300 border-sand-400/40'
+                          : 'bg-[#100d0b] text-stone-400 border-white/10 hover:text-stone-200 hover:border-white/20'
                       }`}
                     >
                       {selected && <Check className="w-3.5 h-3.5" />}
@@ -229,8 +229,8 @@ export default function ProjectInquiryForm({ formData, setFormData, formErrors, 
 
             {/* Project Description */}
             <div>
-              <label className="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
-                Project Description <span className="text-indigo-400">*</span>
+              <label className="block text-xs font-semibold uppercase tracking-wider text-stone-300 mb-2">
+                Project Description <span className="text-copper-400">*</span>
               </label>
               <textarea
                 rows={4}
@@ -242,7 +242,7 @@ export default function ProjectInquiryForm({ formData, setFormData, formErrors, 
                   }))
                 }
                 placeholder="Share your goals, key pages or features you have in mind, and your target timeline..."
-                className={`w-full px-4 py-3 rounded-xl bg-[#05070B] border text-sm text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-indigo-500/50 transition-all resize-none ${
+                className={`w-full px-4 py-3 rounded-xl bg-[#100d0b] border text-sm text-white placeholder-stone-500 focus:outline-none focus:ring-2 focus:ring-copper-500/50 transition-all resize-none ${
                   formErrors.projectDescription
                     ? 'border-rose-500/60'
                     : 'border-white/10'
@@ -259,7 +259,7 @@ export default function ProjectInquiryForm({ formData, setFormData, formErrors, 
             <button
               type="submit"
               disabled={isSubmitting}
-              className="w-full py-3.5 px-6 rounded-xl text-sm sm:text-base font-semibold text-white bg-gradient-to-r from-indigo-500 to-violet-500 hover:from-indigo-400 hover:to-violet-400 disabled:opacity-60 shadow-xl shadow-indigo-500/20 flex items-center justify-center gap-2 transition-all cursor-pointer"
+              className="w-full py-3.5 px-6 rounded-xl text-sm sm:text-base font-semibold text-white bg-gradient-to-r from-copper-500 to-clay-500 hover:from-copper-600 hover:to-clay-600 disabled:opacity-60 shadow-xl shadow-copper-500/20 flex items-center justify-center gap-2 transition-all cursor-pointer"
             >
               {isSubmitting ? (
                 <>
