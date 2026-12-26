@@ -72,7 +72,7 @@ export default function Hero({ navigateToSection, handleDownloadProfile, profile
         {/* Right Column: Arch-Inspired Interactive UI Showcase */}
         <div className="lg:col-span-6 relative">
           <div className="relative mx-auto max-w-lg lg:max-w-none">
-            <div className="relative rounded-t-[180px] rounded-b-3xl bg-gradient-to-b from-indigo-500/15 via-[#0D1117]/90 to-[#0D1117] border border-white/10 p-5 sm:p-7 shadow-2xl overflow-hidden">
+            <div className="relative rounded-3xl bg-gradient-to-b from-indigo-500/15 via-[#0D1117]/90 to-[#0D1117] border border-white/10 p-5 sm:p-7 shadow-2xl overflow-hidden">
               <div className="absolute -top-24 left-1/2 -translate-x-1/2 w-72 h-72 rounded-full bg-indigo-500/20 blur-3xl pointer-events-none" />
 
               {/* Top Deployment Pill */}
