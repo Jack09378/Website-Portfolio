@@ -1,11 +1,11 @@
 import { Code2, Menu } from 'lucide-react';
 import { NAV_LINKS } from '../data/siteData';
 
-export default function Header({ scrolled, navigateToSection, setMobileMenuOpen }) {
+export default function Header({ scrolled, navigateToSection, setMobileMenuOpen, motionEnabled, onToggleMotion }) {
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled ? 'py-3' : 'py-5'
+      className={`site-header fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+        scrolled ? 'py-3 header-scrolled' : 'py-4 sm:py-5'
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
@@ -36,7 +36,7 @@ export default function Header({ scrolled, navigateToSection, setMobileMenuOpen 
         {/* Desktop Floating Pill Nav */}
         <nav
           aria-label="Primary Navigation"
-          className={`hidden md:flex items-center gap-1 p-1.5 rounded-full border transition-all duration-300 ${
+          className={`hidden lg:flex items-center gap-1 p-1.5 rounded-full border transition-all duration-300 ${
             scrolled
               ? 'bg-[#1b1713]/90 border-white/12 shadow-2xl shadow-black/50 backdrop-blur-xl'
               : 'bg-[#1b1713]/70 border-white/8 backdrop-blur-md'
@@ -63,15 +63,20 @@ export default function Header({ scrolled, navigateToSection, setMobileMenuOpen 
           </button>
         </nav>
 
-        {/* Mobile Menu Toggle */}
+        {/* Compact mobile controls */}
+        <div className="lg:hidden flex items-center gap-2 shrink-0">
+          <button type="button" className="mobile-motion-control" aria-pressed={motionEnabled} onClick={onToggleMotion}>
+            Motion {motionEnabled ? 'on' : 'off'}
+          </button>
         <button
           type="button"
           onClick={() => setMobileMenuOpen(true)}
           aria-label="Open menu"
-          className="md:hidden p-2.5 rounded-full bg-[#1b1713]/90 border border-white/10 text-stone-200 hover:text-white hover:border-white/20 transition-colors"
+          className="p-2.5 rounded-full bg-[#1b1713]/90 border border-white/10 text-stone-200 hover:text-white hover:border-white/20 transition-colors"
         >
           <Menu className="w-5 h-5" />
         </button>
+        </div>
       </div>
     </header>
   );

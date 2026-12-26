@@ -3,8 +3,8 @@ import { WEBSITE_TYPES, REQUIRED_FEATURES, BUDGET_OPTIONS } from '../data/siteDa
 
 export default function ProjectInquiryForm({ formData, setFormData, formErrors, isSubmitting, submitStatus, setSubmitStatus, submitErrorMsg, submittedSummary, setSubmittedSummary, handleFormSubmit, toggleFeature }) {
   return (
-    <div className="lg:col-span-7">
-      <div className="rounded-3xl bg-[#1b1713] border border-white/[0.08] p-6 sm:p-8 shadow-2xl">
+    <div className="inquiry-panel min-w-0 lg:col-span-7">
+      <div className="rounded-3xl bg-[#1b1713] border border-white/[0.08] p-4 sm:p-8 shadow-2xl">
         {submitStatus === 'success' && submittedSummary ? (
           <div className="py-8 text-center space-y-6">
             <div className="w-16 h-16 rounded-full bg-emerald-500/15 border border-emerald-400/30 flex items-center justify-center mx-auto">
@@ -77,7 +77,7 @@ export default function ProjectInquiryForm({ formData, setFormData, formErrors, 
             )}
 
             {/* Name & Email */}
-            <div className="grid sm:grid-cols-2 gap-5">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
               <div>
                 <label className="block text-xs font-semibold uppercase tracking-wider text-stone-300 mb-2">
                   Full Name <span className="text-copper-400">*</span>
@@ -92,7 +92,7 @@ export default function ProjectInquiryForm({ formData, setFormData, formErrors, 
                     }))
                   }
                   placeholder="Alex Morgan"
-                  className={`w-full px-4 py-3 rounded-xl bg-[#100d0b] border text-sm text-white placeholder-stone-500 focus:outline-none focus:ring-2 focus:ring-copper-500/50 transition-all ${
+                  className={`w-full min-w-0 max-w-full px-3 sm:px-4 py-3 rounded-xl bg-[#100d0b] border text-sm text-white placeholder-stone-500 focus:outline-none focus:ring-2 focus:ring-copper-500/50 transition-all ${
                     formErrors.fullName ? 'border-rose-500/60' : 'border-white/10'
                   }`}
                 />
@@ -115,7 +115,7 @@ export default function ProjectInquiryForm({ formData, setFormData, formErrors, 
                     }))
                   }
                   placeholder="alex@company.com"
-                  className={`w-full px-4 py-3 rounded-xl bg-[#100d0b] border text-sm text-white placeholder-stone-500 focus:outline-none focus:ring-2 focus:ring-copper-500/50 transition-all ${
+                  className={`w-full min-w-0 max-w-full px-3 sm:px-4 py-3 rounded-xl bg-[#100d0b] border text-sm text-white placeholder-stone-500 focus:outline-none focus:ring-2 focus:ring-copper-500/50 transition-all ${
                     formErrors.email ? 'border-rose-500/60' : 'border-white/10'
                   }`}
                 />
@@ -126,7 +126,7 @@ export default function ProjectInquiryForm({ formData, setFormData, formErrors, 
             </div>
 
             {/* Business Name & Estimated Budget */}
-            <div className="grid sm:grid-cols-2 gap-5">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
               <div>
                 <label className="block text-xs font-semibold uppercase tracking-wider text-stone-300 mb-2">
                   Business Name <span className="text-stone-500">(Optional)</span>
@@ -141,7 +141,7 @@ export default function ProjectInquiryForm({ formData, setFormData, formErrors, 
                     }))
                   }
                   placeholder="Acme Studio LLC"
-                  className="w-full px-4 py-3 rounded-xl bg-[#100d0b] border border-white/10 text-sm text-white placeholder-stone-500 focus:outline-none focus:ring-2 focus:ring-copper-500/50 transition-all"
+                  className="w-full min-w-0 max-w-full px-3 sm:px-4 py-3 rounded-xl bg-[#100d0b] border border-white/10 text-sm text-white placeholder-stone-500 focus:outline-none focus:ring-2 focus:ring-copper-500/50 transition-all"
                 />
               </div>
 
@@ -157,7 +157,7 @@ export default function ProjectInquiryForm({ formData, setFormData, formErrors, 
                       estimatedBudget: e.target.value,
                     }))
                   }
-                  className="w-full px-4 py-3 rounded-xl bg-[#100d0b] border border-white/10 text-sm text-white focus:outline-none focus:ring-2 focus:ring-copper-500/50 transition-all"
+                  className="w-full min-w-0 max-w-full px-3 sm:px-4 py-3 rounded-xl bg-[#100d0b] border border-white/10 text-sm text-white focus:outline-none focus:ring-2 focus:ring-copper-500/50 transition-all"
                 >
                   {BUDGET_OPTIONS.map((opt) => (
                     <option key={opt} value={opt} className="bg-[#1b1713]">
@@ -242,7 +242,7 @@ export default function ProjectInquiryForm({ formData, setFormData, formErrors, 
                   }))
                 }
                 placeholder="Share your goals, key pages or features you have in mind, and your target timeline..."
-                className={`w-full px-4 py-3 rounded-xl bg-[#100d0b] border text-sm text-white placeholder-stone-500 focus:outline-none focus:ring-2 focus:ring-copper-500/50 transition-all resize-none ${
+                className={`w-full min-w-0 max-w-full px-3 sm:px-4 py-3 rounded-xl bg-[#100d0b] border text-sm text-white placeholder-stone-500 focus:outline-none focus:ring-2 focus:ring-copper-500/50 transition-all resize-none ${
                   formErrors.projectDescription
                     ? 'border-rose-500/60'
                     : 'border-white/10'

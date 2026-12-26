@@ -3,10 +3,10 @@ import CinematicVisual from '../components/CinematicVisual';
 
 export default function Hero({ navigateToSection, handleDownloadProfile, profileDownloaded, motionEnabled }) {
   return (
-    <section className="hero-section pt-32 pb-20 lg:pt-40 lg:pb-28 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-7xl mx-auto grid lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+    <section className="hero-section pt-24 pb-14 sm:pt-28 sm:pb-20 lg:pt-40 lg:pb-28 px-4 sm:px-6 lg:px-8">
+      <div className="hero-grid max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-10 lg:gap-10 items-center">
         {/* Left Column: Copy & CTAs */}
-        <div className="hero-copy lg:col-span-6 space-y-7">
+        <div className="hero-copy min-w-0 lg:col-span-6 space-y-5 sm:space-y-7">
           {/* Status Badge */}
           <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-[#1b1713] border border-white/10 text-xs sm:text-sm font-medium text-stone-300 shadow-inner">
             <span className="relative flex h-2.5 w-2.5">
@@ -31,7 +31,7 @@ export default function Hero({ navigateToSection, handleDownloadProfile, profile
           </p>
 
           {/* CTA Buttons */}
-          <div className="flex flex-wrap items-center gap-3.5 pt-1">
+          <div className="hero-actions flex flex-wrap items-center gap-3.5 pt-1">
             <button
               onClick={() => navigateToSection('#contact')}
               className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full text-sm sm:text-base font-semibold text-white bg-gradient-to-r from-copper-500 to-clay-500 hover:from-copper-600 hover:to-clay-600 shadow-xl shadow-copper-500/25 transition-all cursor-pointer"
@@ -48,7 +48,7 @@ export default function Hero({ navigateToSection, handleDownloadProfile, profile
           </div>
 
           {/* Subtle Download Profile Link */}
-          <div className="pt-2 flex flex-wrap items-center gap-6 text-sm text-stone-400">
+          <div className="hero-download pt-2 flex flex-wrap items-center gap-6 text-sm text-stone-400">
             <button
               onClick={handleDownloadProfile}
               className="inline-flex items-center gap-2 text-stone-300 hover:text-sand-300 transition-colors cursor-pointer group"
@@ -71,33 +71,33 @@ export default function Hero({ navigateToSection, handleDownloadProfile, profile
         </div>
 
         {/* Right Column: Arch-Inspired Interactive UI Showcase */}
-        <div className="lg:col-span-6 relative">
+        <div className="hero-visual min-w-0 lg:col-span-6 relative">
           <CinematicVisual enabled={motionEnabled}>
-            <div className="showcase-card relative rounded-3xl bg-gradient-to-b from-copper-500/15 via-[#1b1713]/90 to-[#1b1713] border border-white/10 p-5 sm:p-7 shadow-2xl overflow-hidden">
+            <div className="showcase-card relative rounded-3xl bg-gradient-to-b from-copper-500/15 via-[#1b1713]/90 to-[#1b1713] border border-white/10 p-3.5 sm:p-7 shadow-2xl overflow-hidden">
               <div className="absolute -top-24 left-1/2 -translate-x-1/2 w-72 h-72 rounded-full bg-copper-500/20 blur-3xl pointer-events-none" />
 
-              <div className="relative z-10 flex items-center justify-between mb-4 text-xs font-medium text-stone-400">
+              <div className="relative z-10 flex items-center justify-between gap-2 mb-3 sm:mb-4 text-xs font-medium text-stone-400">
                 <span>Interactive project preview</span>
                 <span className="text-sand-300">DevStudio</span>
               </div>
 
               {/* Layered Card 1: SaaS Analytics Dashboard */}
-              <div className="relative z-10 rounded-2xl bg-[#14110e] border border-white/10 p-4 shadow-xl animate-float-slow">
-                <div className="flex items-center justify-between mb-3">
+              <div className="hero-chart relative z-10 rounded-2xl bg-[#14110e] border border-white/10 p-3 sm:p-4 shadow-xl animate-float-slow">
+                <div className="hero-chart-header flex items-center justify-between gap-2 mb-3">
                   <div>
                     <p className="text-[11px] uppercase tracking-wider text-stone-400">
                       Client Conversion Overview
                     </p>
-                    <p className="text-lg font-bold text-white mt-0.5">
+                    <p className="text-sm sm:text-lg font-bold text-white mt-0.5">
                       Custom Web Solutions
                     </p>
                   </div>
-                  <span className="px-2.5 py-1 rounded-full text-[11px] font-medium bg-copper-500/15 text-copper-300 border border-copper-400/25">
+                  <span className="shrink-0 px-2 py-1 rounded-full text-[10px] sm:text-[11px] font-medium bg-copper-500/15 text-copper-300 border border-copper-400/25">
                     Next.js + TS
                   </span>
                 </div>
                 {/* Mini Bar Chart */}
-                <div className="grid grid-cols-7 gap-2 items-end h-24 pt-2">
+                <div className="grid grid-cols-7 gap-1.5 sm:gap-2 items-end h-14 sm:h-24 pt-2">
                   {[42, 58, 50, 74, 65, 88, 96].map((val, idx) => (
                     <div
                       key={idx}
@@ -117,7 +117,7 @@ export default function Hero({ navigateToSection, handleDownloadProfile, profile
               </div>
 
               {/* Layered Bottom Row: E-commerce Card + Clean Code Widget */}
-              <div className="relative z-10 grid sm:grid-cols-2 gap-4 mt-4">
+              <div className="hero-secondary relative z-10 hidden sm:grid sm:grid-cols-2 gap-4 mt-4">
                 {/* Mini E-Commerce Product Card */}
                 <div className="rounded-2xl bg-[#14110e] border border-white/10 p-3.5 shadow-lg animate-float-delayed">
                   <div className="flex items-center justify-between mb-2.5">

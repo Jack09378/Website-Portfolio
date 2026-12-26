@@ -13,7 +13,7 @@ export default function ProjectModal({ selectedProject, setSelectedProject, setF
         className="fixed inset-0 bg-black/80 backdrop-blur-sm"
         onClick={() => setSelectedProject(null)}
       />
-      <div className="relative z-10 w-full max-w-2xl max-h-[90vh] overflow-y-auto rounded-3xl bg-[#1b1713] border border-white/15 shadow-2xl">
+      <div className="relative z-10 w-full max-w-2xl project-dialog max-h-[90vh] overflow-y-auto rounded-3xl bg-[#1b1713] border border-white/15 shadow-2xl">
         {/* Modal Header Visual */}
         <div className="relative h-56 border-b border-white/10">
           <ProjectMockup type={selectedProject.mockupType} />

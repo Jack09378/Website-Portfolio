@@ -4,12 +4,12 @@ import { NAV_LINKS } from '../data/siteData';
 export default function MobileMenu({ mobileMenuOpen, setMobileMenuOpen, navigateToSection, handleDownloadProfile }) {
   if (!mobileMenuOpen) return null;
   return (
-    <div className="fixed inset-0 z-50 md:hidden">
+    <div className="fixed inset-0 z-50 lg:hidden">
       <div
         className="fixed inset-0 bg-black/75 backdrop-blur-sm"
         onClick={() => setMobileMenuOpen(false)}
       />
-      <div className="fixed top-0 right-0 bottom-0 w-72 max-w-[85vw] bg-[#1b1713] border-l border-white/10 p-6 flex flex-col justify-between shadow-2xl">
+      <div className="fixed top-0 right-0 bottom-0 w-72 max-w-[85vw] bg-[#1b1713] border-l border-white/10 p-6 flex flex-col justify-between gap-6 overflow-y-auto overscroll-contain shadow-2xl">
         <div>
           <div className="flex items-center justify-between mb-8">
             <span className="text-base font-bold text-white">

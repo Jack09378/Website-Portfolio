@@ -96,11 +96,13 @@ export default function App() {
   return (
     <div className="min-h-screen bg-[#100d0b] text-stone-200 font-sans antialiased selection:bg-copper-500/30 selection:text-copper-200 overflow-x-hidden">
       <AmbientBackground />
-      <button type="button" className="motion-control" aria-pressed={motionEnabled} onClick={() => setMotionEnabled(value => !value)}>Motion {motionEnabled ? 'on' : 'off'}</button>
+      <button type="button" className="motion-control hidden lg:inline-flex" aria-pressed={motionEnabled} onClick={() => setMotionEnabled(value => !value)}>Motion {motionEnabled ? 'on' : 'off'}</button>
       <Header
         scrolled={scrolled}
         navigateToSection={navigateToSection}
         setMobileMenuOpen={setMobileMenuOpen}
+        motionEnabled={motionEnabled}
+        onToggleMotion={() => setMotionEnabled(value => !value)}
       />
       <MobileMenu
         mobileMenuOpen={mobileMenuOpen}

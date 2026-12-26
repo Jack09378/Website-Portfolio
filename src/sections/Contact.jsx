@@ -9,9 +9,9 @@ export default function Contact({ inquiry, whatsappUrl, handleCopyEmail, emailCo
       className="py-20 lg:py-28 px-4 sm:px-6 lg:px-8 border-t border-white/[0.06]"
     >
       <div className="max-w-7xl mx-auto">
-        <div className="grid lg:grid-cols-12 gap-12 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
           {/* Left Column: Direct Contact Info */}
-          <div className="lg:col-span-5 space-y-8">
+          <div className="min-w-0 lg:col-span-5 space-y-8">
             <div className="space-y-4">
               <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-copper-400">
                 <span className="w-6 h-[1px] bg-copper-400" />
@@ -29,8 +29,8 @@ export default function Contact({ inquiry, whatsappUrl, handleCopyEmail, emailCo
             {/* Direct Contact Cards */}
             <div className="space-y-4">
               {/* Email Card */}
-              <div className="rounded-2xl bg-[#1b1713] border border-white/[0.08] p-5 flex items-center justify-between gap-4">
-                <div className="flex items-center gap-4 min-w-0">
+              <div className="rounded-2xl bg-[#1b1713] border border-white/[0.08] p-3.5 sm:p-5 flex items-center justify-between gap-2 sm:gap-4">
+                <div className="flex items-center gap-2.5 sm:gap-4 min-w-0">
                   <div className="w-11 h-11 rounded-xl bg-copper-500/10 border border-copper-400/20 flex items-center justify-center shrink-0">
                     <Mail className="w-5 h-5 text-copper-400" />
                   </div>
@@ -38,7 +38,7 @@ export default function Contact({ inquiry, whatsappUrl, handleCopyEmail, emailCo
                     <p className="text-xs text-stone-400">Email Directly</p>
                     <a
                       href={`mailto:${CONTACT_EMAIL}`}
-                      className="text-sm sm:text-base font-semibold text-white hover:text-copper-300 transition-colors truncate block"
+                      className="text-sm sm:text-base font-semibold text-white hover:text-copper-300 transition-colors break-all block"
                     >
                       {CONTACT_EMAIL}
                     </a>
@@ -68,9 +68,9 @@ export default function Contact({ inquiry, whatsappUrl, handleCopyEmail, emailCo
                 href={whatsappUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="rounded-2xl bg-[#1b1713] border border-white/[0.08] hover:border-emerald-500/35 p-5 flex items-center justify-between gap-4 transition-all group"
+                className="rounded-2xl bg-[#1b1713] border border-white/[0.08] hover:border-emerald-500/35 p-3.5 sm:p-5 flex items-center justify-between gap-2 sm:gap-4 transition-all group"
               >
-                <div className="flex items-center gap-4">
+                <div className="flex items-center gap-2.5 sm:gap-4 min-w-0">
                   <div className="w-11 h-11 rounded-xl bg-emerald-500/10 border border-emerald-400/20 flex items-center justify-center shrink-0">
                     <MessageSquare className="w-5 h-5 text-emerald-400" />
                   </div>
