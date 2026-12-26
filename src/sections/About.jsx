@@ -11,19 +11,19 @@ export default function About({ handleDownloadProfile, profileDownloaded }) {
         <div className="grid lg:grid-cols-12 gap-12 items-start">
           {/* Left Narrative */}
           <div className="lg:col-span-5 space-y-6">
-            <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-indigo-400">
-              <span className="w-6 h-[1px] bg-indigo-400" />
+            <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-copper-400">
+              <span className="w-6 h-[1px] bg-copper-400" />
               About Me
             </div>
             <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-white">
               Independent Developer. Agency-Grade Execution.
             </h2>
-            <p className="text-slate-400 leading-relaxed">
+            <p className="text-stone-400 leading-relaxed">
               I am an independent freelance web developer who partners directly with businesses,
               startups, and entrepreneurs to turn ideas into polished, high-performing websites
               and web applications.
             </p>
-            <p className="text-slate-400 leading-relaxed">
+            <p className="text-stone-400 leading-relaxed">
               Instead of passing your project through layers of middlemen, I work directly with
               you—understanding your business model, designing an intuitive interface, and
               engineering a scalable solution tailored to your exact requirements and budget.
@@ -32,9 +32,9 @@ export default function About({ handleDownloadProfile, profileDownloaded }) {
             <div className="pt-2">
               <button
                 onClick={handleDownloadProfile}
-                className="inline-flex items-center gap-2.5 px-5 py-3 rounded-xl text-sm font-semibold text-white bg-[#0D1117] hover:bg-white/[0.06] border border-white/12 transition-all cursor-pointer"
+                className="inline-flex items-center gap-2.5 px-5 py-3 rounded-xl text-sm font-semibold text-white bg-[#1b1713] hover:bg-white/[0.06] border border-white/12 transition-all cursor-pointer"
               >
-                <Download className="w-4 h-4 text-indigo-400" />
+                <Download className="w-4 h-4 text-copper-400" />
                 {profileDownloaded ? 'Profile Downloaded!' : 'Download Developer Profile'}
               </button>
             </div>
@@ -47,17 +47,17 @@ export default function About({ handleDownloadProfile, profileDownloaded }) {
               return (
                 <div
                   key={pillar.title}
-                  className={`rounded-2xl bg-[#0D1117] border border-white/[0.08] p-6 hover:border-indigo-500/30 transition-all ${
+                  className={`rounded-2xl bg-[#1b1713] border border-white/[0.08] p-6 hover:border-copper-500/30 transition-all ${
                     idx === 4 ? 'sm:col-span-2' : ''
                   }`}
                 >
-                  <div className="w-10 h-10 rounded-xl bg-indigo-500/10 border border-indigo-400/20 flex items-center justify-center mb-4">
-                    <Icon className="w-5 h-5 text-indigo-400" />
+                  <div className="w-10 h-10 rounded-xl bg-copper-500/10 border border-copper-400/20 flex items-center justify-center mb-4">
+                    <Icon className="w-5 h-5 text-copper-400" />
                   </div>
                   <h3 className="text-base font-semibold text-white mb-2">
                     {pillar.title}
                   </h3>
-                  <p className="text-sm text-slate-400 leading-relaxed">
+                  <p className="text-sm text-stone-400 leading-relaxed">
                     {pillar.description}
                   </p>
                 </div>

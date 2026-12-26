@@ -9,14 +9,14 @@ export default function Services() {
     >
       <div className="max-w-7xl mx-auto">
         <div className="max-w-2xl mb-14 space-y-4">
-          <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-indigo-400">
-            <span className="w-6 h-[1px] bg-indigo-400" />
+          <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-copper-400">
+            <span className="w-6 h-[1px] bg-copper-400" />
             Services
           </div>
           <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-white">
             Complete Web Solutions Built for Growth
           </h2>
-          <p className="text-slate-400">
+          <p className="text-stone-400">
             Whether you need a crisp corporate website, a custom online store, or a full-stack
             web application, every solution is engineered for reliability and results.
           </p>
@@ -28,7 +28,7 @@ export default function Services() {
             return (
               <div
                 key={service.title}
-                className="group relative rounded-2xl bg-[#0D1117] border border-white/[0.08] hover:border-white/20 p-7 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 overflow-hidden"
+                className="group relative rounded-2xl bg-[#1b1713] border border-white/[0.08] hover:border-white/20 p-7 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 overflow-hidden"
               >
                 <div
                   className={`absolute inset-0 bg-gradient-to-br ${service.accent} opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none`}
@@ -40,16 +40,16 @@ export default function Services() {
                   <h3 className="text-lg font-bold text-white mb-2.5">
                     {service.title}
                   </h3>
-                  <p className="text-sm text-slate-400 leading-relaxed mb-6">
+                  <p className="text-sm text-stone-400 leading-relaxed mb-6">
                     {service.description}
                   </p>
                   <ul className="space-y-2.5">
                     {service.features.map((feat) => (
                       <li
                         key={feat}
-                        className="flex items-start gap-2.5 text-sm text-slate-300"
+                        className="flex items-start gap-2.5 text-sm text-stone-300"
                       >
-                        <Check className="w-4 h-4 text-indigo-400 shrink-0 mt-0.5" />
+                        <Check className="w-4 h-4 text-copper-400 shrink-0 mt-0.5" />
                         <span>{feat}</span>
                       </li>
                     ))}

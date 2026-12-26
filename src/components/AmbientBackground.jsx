@@ -18,9 +18,9 @@ export default function AmbientBackground() {
 
       {/* Ambient Background Radial Gradients */}
       <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden">
-        <div className="absolute -top-40 left-1/4 w-[520px] h-[520px] rounded-full bg-indigo-600/10 blur-[130px]" />
-        <div className="absolute top-1/3 -right-32 w-[460px] h-[460px] rounded-full bg-cyan-500/10 blur-[130px]" />
-        <div className="absolute bottom-0 left-1/3 w-[500px] h-[500px] rounded-full bg-violet-600/8 blur-[140px]" />
+        <div className="absolute -top-40 left-1/4 w-[520px] h-[520px] rounded-full bg-copper-600/10 blur-[130px]" />
+        <div className="absolute top-1/3 -right-32 w-[460px] h-[460px] rounded-full bg-sand-500/10 blur-[130px]" />
+        <div className="absolute bottom-0 left-1/3 w-[500px] h-[500px] rounded-full bg-clay-600/8 blur-[140px]" />
       </div>
     </>
   );
